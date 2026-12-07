@@ -1,0 +1,186 @@
+.homepage {
+  --barn-red: #991f26;
+  --barn-cream: #faf5ec;
+  --barn-ink: #302520;
+  margin: 0;
+  color: var(--barn-ink);
+  background: var(--barn-cream);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.homepage * {
+  box-sizing: border-box;
+}
+
+.homepage h1,
+.homepage h2,
+.homepage h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.homepage h1 {
+  max-width: 12ch;
+  font-size: clamp(2.8rem, 6vw, 6rem);
+}
+
+.homepage h2 {
+  color: var(--barn-red);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.homepage h3 {
+  color: var(--barn-red);
+  font-size: 1.65rem;
+}
+
+.homepage a {
+  color: var(--barn-red);
+  font-weight: 650;
+  text-underline-offset: .25em;
+}
+
+.homepage a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.homepage .home-header {
+  padding: .85rem 1rem .4rem;
+  text-align: center;
+  color: white;
+  background: var(--barn-red);
+  border-bottom: 1px solid rgb(255 255 255 / 35%);
+}
+
+.homepage .home-header .logo {
+  display: block;
+  width: min(100%, 11.5rem);
+  max-width: 280px;
+  height: auto;
+  margin-inline: auto;
+  margin-bottom: 15px;
+  filter: brightness(0) invert(1);
+}
+
+.homepage .home-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 clamp(.65rem, 2.5vw, 1.5rem);
+}
+
+.homepage .home-header nav a {
+  display: block;
+  padding: .35rem .15rem;
+  color: inherit;
+  font-size: .85rem;
+  text-decoration: none;
+}
+
+.homepage .home-header nav a:hover,
+.homepage .home-header nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.homepage .home-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: clamp(1.25rem, 3vw, 2.5rem);
+  margin-inline: calc(clamp(.5rem, 1.5vw, 1.25rem) + 10px);
+  border-radius: .5rem;
+  overflow: hidden;
+  color: white;
+  background: var(--barn-red);
+}
+
+.homepage .home-hero-copy {
+  align-self: center;
+  padding: clamp(2rem, 7vw, 7rem);
+}
+
+.homepage .home-hero-copy p {
+  max-width: 34ch;
+  margin: 1.25rem 0;
+}
+
+.homepage .home-button {
+  display: inline-block;
+  padding: .75rem 1.15rem;
+  background: white;
+  border: 1px solid white;
+  text-decoration: none;
+}
+
+.homepage .home-button:hover {
+  color: white;
+  background: transparent;
+}
+
+.homepage .home-button:focus-visible {
+  outline-color: white;
+}
+
+.homepage .home-photo {
+  min-height: 18rem;
+  background-color: #efe2d7;
+  background-position: center;
+  background-size: cover;
+}
+
+.homepage .home-photo-flowers {
+  background-image: url("https://images.squarespace-cdn.com/content/v1/62aaa9e96c7bd14752b58656/4a680edc-2f46-4cb9-9123-c4bdedc30910/IMG_7525_jpg.jpg?format=1000w");
+}
+
+.homepage .home-intro,
+.homepage .home-featured {
+  max-width: 70rem;
+  margin: auto;
+  padding: clamp(2.75rem, 6vw, 5rem) 1.25rem;
+}
+
+.homepage .home-intro {
+  text-align: center;
+}
+
+.homepage .home-intro p {
+  max-width: 58ch;
+  margin: 1.15rem auto;
+}
+
+.homepage .home-featured {
+  padding-top: 0;
+}
+
+.homepage .home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.homepage .home-grid article {
+  padding: 1.5rem;
+  border-top: 3px solid var(--barn-red);
+  border-radius: .35rem;
+  background: white;
+}
+
+.homepage .home-footer {
+  padding: 2rem 1.25rem;
+  background: #f0e4d8;
+  text-align: center;
+}
+
+.homepage .home-footer p {
+  margin: 0 0 .4rem;
+}
+
+@media (max-width: 42rem) {
+  .homepage .home-hero,
+  .homepage .home-grid {
+    grid-template-columns: 1fr;
+  }
+}

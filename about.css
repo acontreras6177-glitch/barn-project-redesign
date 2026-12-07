@@ -1,0 +1,223 @@
+/* General page styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f7f5f1;
+    color: #302b27;
+}
+
+/* Website header */
+header {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.logo {
+    max-width: 280px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 5px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Page heading */
+.page-title {
+    text-align: center;
+    margin-bottom: 35px;
+    padding: 75px 25px;
+    color: #ffffff;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.48)),
+        url("images/about-field.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.page-title h1 {
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.page-title p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Our story */
+.story {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    background-color: #ffffff;
+    border: 1px solid #d8d1c7;
+    margin-bottom: 35px;
+}
+
+.story-heading {
+    background-color: #eae4da;
+    padding: 35px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.story-heading h2 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.year {
+    color: #991f26;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.story-text {
+    padding: 30px;
+}
+
+.story-text p:first-child {
+    margin-top: 0;
+}
+
+.story-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* About cards */
+.about-section {
+    margin-bottom: 35px;
+}
+
+.about-section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.about-card {
+    background-color: #ffffff;
+    border: 1px solid #d8d1c7;
+    padding: 25px;
+    text-align: center;
+}
+
+.about-card h3 {
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.about-card p {
+    margin: 0;
+}
+
+/* Visit section */
+.visit {
+    background-color: #eae4da;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.visit h2 {
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+.visit p {
+    margin: 0 auto 15px;
+    max-width: 650px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #991f26;
+    color: #ffffff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #302b27;
+}
+
+/* Footer */
+footer {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+
+    .logo {
+        max-width: 230px;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    .story {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-heading,
+    .story-text,
+    .about-card,
+    .visit {
+        padding: 20px;
+    }
+}

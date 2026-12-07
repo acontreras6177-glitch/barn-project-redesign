@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f7f5f1;
+    color: #302b27;
+}
+
+header {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin: 5px 0;
+    font-size: 38px;
+}
+
+.course {
+    margin: 0;
+    font-weight: bold;
+}
+
+.subtitle {
+    margin: 5px 0 0;
+    font-size: 18px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.intro {
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #d8d1c7;
+    padding: 40px 30px;
+    margin-bottom: 35px;
+}
+
+.intro h2,
+.section h2,
+.technology h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.intro p,
+.redesign p,
+.technology p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+    display: inline-block;
+    background-color: #991f26;
+    color: #ffffff;
+    padding: 10px 25px;
+    margin-top: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #302b27;
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section > h2 {
+    text-align: center;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card,
+.feature {
+    background-color: #ffffff;
+    border: 1px solid #d8d1c7;
+    padding: 25px;
+}
+
+.card h3,
+.feature h3 {
+    margin-top: 0;
+    color: #991f26;
+}
+
+.redesign {
+    background-color: #eae4da;
+    padding: 30px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.technology {
+    background-color: #302b27;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 30px;
+    margin-bottom: 35px;
+}
+
+.secondary {
+    background-color: #991f26;
+}
+
+footer {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    margin: 5px auto;
+    max-width: 800px;
+}
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .card-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro,
+    .card,
+    .feature,
+    .redesign,
+    .technology {
+        padding: 20px;
+    }
+}

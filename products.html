@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers & Products | The Barn</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <img src="images/logo.png" alt="The Barn Florist & Mercantile Store" class="logo">
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="products.html" aria-current="page">Flowers &amp; Products</a>
+        <a href="ordering.html">Ordering</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+    <main>
+       <section class="intro">
+    <h1>Our Flowers &amp; Products</h1>
+    <p>Browse our fresh flower bouquets and unique antique merchandise. Everything is hand-selected for quality and charm.</p>
+</section>
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="flowers">Flowers</button>
+            <button class="filter-btn" data-category="merchandise">Merchandise</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </main>
+
+    <footer>
+        <p>The Barn Florist &amp; Mercantile Store</p>
+        <p>13283 Hwy 8 Business, El Cajon, CA 92021</p>
+        <p><a href="tel:+16195924444">619-592-4444</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

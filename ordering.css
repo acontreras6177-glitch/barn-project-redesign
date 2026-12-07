@@ -1,0 +1,338 @@
+
+/* General page styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #faf5ec;
+    color: #302520;
+}
+
+/* Website header */
+header {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+/* Barn logo */
+.logo {
+    display: block;
+    width: 184px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 5px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 36px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #991f26;
+}
+
+h3 {
+    margin-bottom: 5px;
+    font-size: 20px;
+    color: #991f26;
+}
+
+a {
+    color: #991f26;
+    overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+/* Page introduction */
+.intro {
+    background-color: #302520;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/red-barn-bouquet.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 25px;
+    margin-bottom: 35px;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Recommended flowers */
+.flower-section {
+    margin-bottom: 35px;
+}
+
+.flower-section h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    text-align: center;
+    margin: 0 auto 25px;
+    max-width: 650px;
+}
+
+.flower-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.flower-card {
+    background-color: #ffffff;
+    border-top: 3px solid #991f26;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.flower-card:hover {
+    background-color: #f0e4d8;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.flower-card h3 {
+    margin-top: 15px;
+}
+
+.flower-card p {
+    font-weight: bold;
+}
+
+.flower-card input {
+    accent-color: #991f26;
+}
+
+/* Complete flower collection */
+.collection-section {
+    background-color: #f0e4d8;
+    padding: 30px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.collection-section h2 {
+    margin-bottom: 10px;
+}
+
+.collection-section p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.collection-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.collection-section select {
+    width: 100%;
+    max-width: 650px;
+    padding: 12px;
+    border: 1px solid #d8d1c7;
+    background-color: #ffffff;
+    color: #302520;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+}
+
+/* Ordering details */
+.details-layout {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.details-box {
+    flex: 1;
+    min-width: 0;
+    background-color: #ffffff;
+    border-top: 3px solid #991f26;
+    padding: 25px;
+}
+
+.details-box label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.details-box select,
+.details-box input,
+.details-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8d1c7;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+}
+
+.details-box p {
+    line-height: 1.6;
+}
+
+/* Order summary */
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.summary-row p,
+.summary-row h3 {
+    margin: 10px 0;
+}
+
+.summary-row p:last-child,
+.summary-row h3:last-child {
+    text-align: right;
+}
+
+.total {
+    border-top: 1px solid #d8d1c7;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.small-note {
+    font-size: 14px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #991f26;
+    color: #ffffff;
+    padding: 10px 25px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #7c1920;
+}
+
+/* Order review message */
+#confirmation {
+    background-color: #f0e4d8;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #991f26;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    .intro {
+        padding: 45px 20px;
+    }
+
+    .intro h1 {
+        font-size: 28px;
+    }
+
+    .flower-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-layout {
+        flex-direction: column;
+    }
+
+    .details-box {
+        padding: 20px;
+    }
+
+    .collection-section {
+        padding: 20px;
+    }
+
+    .flower-card img {
+        height: 280px;
+    }
+}
+
+
+

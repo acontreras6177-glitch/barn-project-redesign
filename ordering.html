@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ordering | The Barn</title>
+    <link rel="stylesheet" href="ordering.css">
+</head>
+
+<body>
+
+    <!-- Website logo and navigation -->
+    <header>
+        <a href="home.html">
+            <img src="images/logo.png"
+                 alt="The Barn Florist & Mercantile Store"
+                 class="logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="home.html">Home</a>
+            <a href="products.html">Flowers &amp; Products</a>
+            <a href="ordering.html" aria-current="page">Ordering</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page introduction -->
+        <section class="intro">
+            <h1>Order Flowers</h1>
+
+            <p>
+                Choose your favorite flower arrangement,
+                select pickup or delivery, and customize
+                your order.
+            </p>
+        </section>
+
+        <form id="order-form" autocomplete="off">
+
+            <!-- Recommended flowers -->
+            <section class="flower-section">
+
+                <h2>Our Recommendations</h2>
+
+                <p class="section-description">
+                    Explore some of our favorite arrangements.
+                    Select a bouquet below or choose from our
+                    complete flower collection.
+                </p>
+
+                <div class="flower-grid">
+
+                    <label class="flower-card">
+                        <img src="images/dinos-pick.jpg"
+                             alt="Dino's Pick flower arrangement">
+
+                        <h3>Dino's Pick</h3>
+                        <p>$69.99</p>
+
+                        <input type="radio" name="flower"
+                               value="Dino's Pick|69.99">
+                        Select
+                    </label>
+
+                    <label class="flower-card">
+                        <img src="images/passion-bouquet.jpg"
+                             alt="Passion Bouquet">
+
+                        <h3>Passion Bouquet</h3>
+                        <p>$69.99</p>
+
+                        <input type="radio" name="flower"
+                               value="Passion Bouquet|69.99">
+                        Select
+                    </label>
+
+                    <label class="flower-card">
+                        <img src="images/red-barn-bouquet.jpg"
+                             alt="The Red Barn Bouquet">
+
+                        <h3>The Red Barn Bouquet</h3>
+                        <p>$69.99</p>
+
+                        <input type="radio" name="flower"
+                               value="The Red Barn Bouquet|69.99">
+                        Select
+                    </label>
+
+                    <label class="flower-card">
+                        <img src="images/good-vibes.jpg"
+                             alt="Good Vibes Bouquet">
+
+                        <h3>Good Vibes Bouquet</h3>
+                        <p>$69.99</p>
+
+                        <input type="radio" name="flower"
+                               value="Good Vibes Bouquet|69.99">
+                        Select
+                    </label>
+
+                    <label class="flower-card">
+                        <img src="images/brunos-pick.jpg"
+                             alt="Bruno's Pick flower arrangement">
+
+                        <h3>Bruno's Pick</h3>
+                        <p>$79.99</p>
+
+                        <input type="radio" name="flower"
+                               value="Bruno's Pick|79.99">
+                        Select
+                    </label>
+
+                    <label class="flower-card">
+                        <img src="images/lullaby-bouquet.jpg"
+                             alt="Lullaby Bouquet">
+
+                        <h3>Lullaby Bouquet</h3>
+                        <p>$79.99</p>
+
+                        <input type="radio" name="flower"
+                               value="Lullaby Bouquet|79.99">
+                        Select
+                    </label>
+
+                </div>
+            </section>
+
+            <!-- Complete flower collection -->
+            <section class="collection-section">
+
+                <h2>Explore All Arrangements</h2>
+
+                <p>
+                    Looking for something different?
+                    Choose from our complete collection
+                    of flower arrangements below.
+                </p>
+
+                <label for="all-flowers">
+                    Select an Arrangement
+                </label>
+
+                <select id="all-flowers">
+
+                    <option value="">
+                        Choose from the Full Collection
+                    </option>
+
+                    <option value="Dino's Pick|69.99">
+                        Dino's Pick - $69.99
+                    </option>
+
+                    <option value="Passion Bouquet|69.99">
+                        Passion Bouquet - $69.99
+                    </option>
+
+                    <option value="The Red Barn Bouquet|69.99">
+                        The Red Barn Bouquet - $69.99
+                    </option>
+
+                    <option value="Good Vibes Bouquet|69.99">
+                        Good Vibes Bouquet - $69.99
+                    </option>
+
+                    <option value="The Birthday Gift|69.99">
+                        The Birthday Gift - $69.99
+                    </option>
+
+                    <option value="Lets Celebrate!|69.99">
+                        Lets Celebrate! - $69.99
+                    </option>
+
+                    <option value="Birthday Cake|69.99">
+                        Birthday Cake - $69.99
+                    </option>
+
+                    <option value="Bruno's Pick|79.99">
+                        Bruno's Pick - $79.99
+                    </option>
+
+                    <option value="Lullaby Bouquet|79.99">
+                        Lullaby Bouquet - $79.99
+                    </option>
+
+                    <option value="Lust for Life|79.99">
+                        Lust for Life - $79.99
+                    </option>
+
+                    <option value="Just for you bouquet|79.99">
+                        Just for you bouquet - $79.99
+                    </option>
+
+                    <option value="El Sol Bouquet|79.99">
+                        El Sol Bouquet - $79.99
+                    </option>
+
+                    <option value="Sunny Days bouquet|79.99">
+                        Sunny Days bouquet - $79.99
+                    </option>
+
+                    <option value="Double Fantasy Bouquet|79.99">
+                        Double Fantasy Bouquet - $79.99
+                    </option>
+
+                    <option value="Missed you bouquet|79.99">
+                        Missed you bouquet - $79.99
+                    </option>
+
+                    <option value="Heart Of Gold Bouquet|79.99">
+                        Heart Of Gold Bouquet - $79.99
+                    </option>
+
+                    <option value="Treasured Memories Bouquet|79.99">
+                        Treasured Memories Bouquet - $79.99
+                    </option>
+
+                    <option value="Dozen Roses|79.99">
+                        Dozen Roses - $79.99
+                    </option>
+
+                    <option value="Pablo's Pick|89.99">
+                        Pablo's Pick - $89.99
+                    </option>
+
+                    <option value="Blissful Bouquet|89.99">
+                        Blissful Bouquet - $89.99
+                    </option>
+
+                    <option value="Precious Stars Bouquet|89.99">
+                        Precious Stars Bouquet - $89.99
+                    </option>
+
+                    <option value="Don't Think Twice Bouquet|89.99">
+                        Don't Think Twice Bouquet - $89.99
+                    </option>
+
+                    <option value="Sun rays bouquet|89.99">
+                        Sun rays bouquet - $89.99
+                    </option>
+
+                    <option value="Missed you Bouquet|89.99">
+                        Missed you Bouquet - $89.99
+                    </option>
+
+                    <option value="Sweet Treat|99.99">
+                        Sweet Treat - $99.99
+                    </option>
+
+                    <option value="Field Of Fowers Bouquet|110.00">
+                        Field Of Fowers Bouquet - $110.00
+                    </option>
+
+                    <option value="Lazy Afternoons Bouquet|110.00">
+                        Lazy Afternoons Bouquet - $110.00
+                    </option>
+
+                    <option value="2 Dozen Roses|149.99">
+                        2 Dozen Roses - $149.99
+                    </option>
+
+                    <option value="Bruno's Pick|160.00">
+                        Bruno's Pick - $160.00
+                    </option>
+
+                    <option value="XO Bouquet|200.00">
+                        XO Bouquet - $200.00
+                    </option>
+
+                    <option value="Timeless|200.00">
+                        Timeless - $200.00
+                    </option>
+
+                    <option value="Sunset Horizon Bouquet|200.00">
+                        Sunset Horizon Bouquet - $200.00
+                    </option>
+
+                    <option value="Sunrise bouquet|200.00">
+                        Sunrise bouquet - $200.00
+                    </option>
+
+                    <option value="Tropical Feels|240.00">
+                        Tropical Feels - $240.00
+                    </option>
+
+                </select>
+
+            </section>
+
+            <!-- Customize order and summary -->
+            <div class="details-layout">
+
+                <section class="details-box">
+
+                    <h2>Customize Your Order</h2>
+
+                    <label for="order-method">
+                        Pickup or Delivery
+                    </label>
+
+                    <select id="order-method">
+                        <option value="pickup">
+                            Store Pickup - Free
+                        </option>
+
+                        <option value="delivery">
+                            Local Delivery - $19.99
+                        </option>
+                    </select>
+
+                    <label for="order-date">
+                        Preferred Date
+                    </label>
+
+                    <input type="date" id="order-date">
+
+                    <label for="gift-message">
+                        Gift Message (Optional)
+                    </label>
+
+                    <textarea id="gift-message"
+                              rows="4"
+                              placeholder="Write a short message"></textarea>
+
+                    <p>
+                        Delivery is available in selected
+                        local areas. Please contact the
+                        store to confirm delivery availability.
+                    </p>
+
+                </section>
+
+                <!-- Order summary -->
+                <section class="details-box">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+                        <p>Selected Bouquet</p>
+                        <p id="selected-name">
+                            No arrangement selected
+                        </p>
+                    </div>
+
+                    <div class="summary-row">
+                        <p>Flower Price</p>
+                        <p id="flower-price">—</p>
+                    </div>
+
+                    <div class="summary-row">
+                        <p>Delivery Fee</p>
+                        <p id="delivery-price">—</p>
+                    </div>
+
+                    <div class="summary-row total">
+                        <h3>Estimated Total</h3>
+                        <h3 id="total-price">—</h3>
+                    </div>
+
+                    <p class="small-note">
+                        Estimated total before tax.
+                    </p>
+
+                    <button type="submit" class="button">
+                        Review Order
+                    </button>
+
+                    <p id="confirmation"
+                       aria-live="polite" hidden></p>
+
+                </section>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>The Barn Florist &amp; Mercantile Store</p>
+        <p>13283 Hwy 8 Business, El Cajon, CA 92021</p>
+
+        <p>
+            <a href="tel:+16195924444">
+                619-592-4444
+            </a>
+        </p>
+    </footer>
+
+    <script src="ordering.js"></script>
+
+</body>
+</html>
+
