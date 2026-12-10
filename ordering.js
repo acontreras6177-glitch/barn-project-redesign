@@ -1,4 +1,4 @@
-
+/* Ordering Page JavaScript - Mohit */
 /* Ordering Page JavaScript */
 
 // Get HTML elements
