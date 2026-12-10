@@ -1,3 +1,4 @@
+/* Flowers & Products page javascript - Angel */
 const products = [
     {
         name: "The Red Barn Bouquet",
